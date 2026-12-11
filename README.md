@@ -1,10 +1,11 @@
 <div align="center">
 
 # SpyRole — Undercover Word Game
+
 ### Social Deduction Party Game Web App
 
-[![Deploy to GitHub Pages](https://github.com/SouL-Dev-exe/imposter_project/actions/workflows/deploy.yml/badge.svg)](https://github.com/SouL-Dev-exe/imposter_project/actions/workflows/deploy.yml)
-[![Live Demo](https://img.shields.io/badge/Demo-Play%20Now-6366f1?style=for-the-badge&logo=googlechrome&logoColor=white)](https://SouL-Dev-exe.github.io/imposter_project/)
+[![Deploy to GitHub Pages](https://github.com/soula-dev/imposter_project/actions/workflows/deploy.yml/badge.svg)](https://github.com/soula-dev/imposter_project/actions/workflows/deploy.yml)
+[![Live Demo](https://img.shields.io/badge/Demo-Play%20Now-6366f1?style=for-the-badge&logo=googlechrome&logoColor=white)](https://soula-dev.github.io/imposter_project/)
 [![React](https://img.shields.io/badge/React-19-61dafb?style=flat-square&logo=react&logoColor=black)](https://react.dev/)
 [![Vite](https://img.shields.io/badge/Vite-8-646cff?style=flat-square&logo=vite&logoColor=white)](https://vite.dev/)
 [![TailwindCSS](https://img.shields.io/badge/Tailwind-v4-38bdf8?style=flat-square&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
@@ -14,7 +15,7 @@
   A sleek, mobile-first web app for the social deduction party game. Play together on a single phone with <b>Pass & Play</b> mode, or host an <b>Online Multiplayer</b> room where everyone joins on their own device via QR Code or room code.
 </p>
 
-[**Play Live Demo**](https://SouL-Dev-exe.github.io/imposter_project/) • [**How to Play**](#-how-to-play) • [**Features**](#-features) • [**Tech Stack**](#-tech-stack) • [**Local Setup**](#-quick-start)
+[**Play Live Demo**](https://soula-dev.github.io/imposter_project/) • [**How to Play**](#-how-to-play) • [**Features**](#-features) • [**Tech Stack**](#-tech-stack) • [**Local Setup**](#-quick-start)
 
 </div>
 
@@ -31,6 +32,7 @@ The game pits a group of **Civilians** against secretly infiltrated **Impostors*
 | 👤 **Mr. White** | Receives **no word at all** | Bluff through the clue rounds, avoid detection, and steal the win by guessing the word. |
 
 ### 🔄 Game Flow
+
 1. **Lobby & Setup:** Pick player names, adjust role distribution, and choose categories.
 2. **Secret Reveal:** Each player privately checks their role and word.
 3. **Clue Round:** Players take turns giving a single-word or short clue related to their word.
@@ -93,22 +95,27 @@ graph LR
 ## 🚀 Quick Start
 
 ### Prerequisites
+
 Make sure you have [Node.js](https://nodejs.org/) installed (v18.0.0 or higher).
 
 ### 1. Clone & Install
+
 ```bash
-git clone https://github.com/SouL-Dev-exe/imposter_project.git
+git clone https://github.com/soula-dev/imposter_project.git
 cd imposter_project
 npm install
 ```
 
 ### 2. Run Locally
+
 ```bash
 npm run dev
 ```
+
 Open **[http://localhost:5173](http://localhost:5173)** in your browser.
 
 ### 3. Production Build & Linting
+
 ```bash
 # Type check and lint
 npm run lint
@@ -125,10 +132,13 @@ npm run preview
 ## 🚀 Deployment
 
 ### GitHub Pages (Automated CI/CD)
+
 This repository includes an automated GitHub Actions workflow (`.github/workflows/deploy.yml`). Any push to the `main` branch automatically builds and deploys the latest version to GitHub Pages.
 
 ### Manual Deploy
+
 You can also deploy manually at any time via:
+
 ```bash
 npm run deploy
 ```
@@ -190,5 +200,5 @@ Contributions are what make the open-source community an amazing place to learn,
 ---
 
 <div align="center">
-  <sub>Built by <a href="https://github.com/SouL-Dev-exe">SouLa</a>.</sub>
+  <sub>Built by <a href="https://github.com/soula-dev">SouLa</a>.</sub>
 </div>
