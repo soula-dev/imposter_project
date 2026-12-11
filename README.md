@@ -1,7 +1,7 @@
 <div align="center">
 
-# 🕵️‍♂️ Undercover / The Imposter
-### Modern Social Deduction Party Game Web App
+# SpyRole — Undercover Word Game
+### Social Deduction Party Game Web App
 
 [![Deploy to GitHub Pages](https://github.com/SouL-Dev-exe/imposter_project/actions/workflows/deploy.yml/badge.svg)](https://github.com/SouL-Dev-exe/imposter_project/actions/workflows/deploy.yml)
 [![Live Demo](https://img.shields.io/badge/Demo-Play%20Now-6366f1?style=for-the-badge&logo=googlechrome&logoColor=white)](https://SouL-Dev-exe.github.io/imposter_project/)
@@ -9,13 +9,12 @@
 [![Vite](https://img.shields.io/badge/Vite-8-646cff?style=flat-square&logo=vite&logoColor=white)](https://vite.dev/)
 [![TailwindCSS](https://img.shields.io/badge/Tailwind-v4-38bdf8?style=flat-square&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![Supabase](https://img.shields.io/badge/Supabase-Realtime-3ecf8e?style=flat-square&logo=supabase&logoColor=white)](https://supabase.com/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
 
 <p align="center">
-  A sleek, mobile-first web app for the popular social deduction party game. Play together on a single phone with <b>Pass & Play</b> mode, or host an <b>Online Multiplayer</b> room where everyone joins on their own device via QR Code or room code.
+  A sleek, mobile-first web app for the social deduction party game. Play together on a single phone with <b>Pass & Play</b> mode, or host an <b>Online Multiplayer</b> room where everyone joins on their own device via QR Code or room code.
 </p>
 
-[🕹️ **Play Live Demo**](https://SouL-Dev-exe.github.io/imposter_project/) • [📖 **How to Play**](#-how-to-play) • [✨ **Features**](#-features) • [🛠️ **Tech Stack**](#%EF%B8%8F-tech-stack) • [🚀 **Local Setup**](#-quick-start)
+[**Play Live Demo**](https://SouL-Dev-exe.github.io/imposter_project/) • [**How to Play**](#-how-to-play) • [**Features**](#-features) • [**Tech Stack**](#-tech-stack) • [**Local Setup**](#-quick-start)
 
 </div>
 
@@ -134,11 +133,6 @@ You can also deploy manually at any time via:
 npm run deploy
 ```
 
-Windows users can simply double-click:
-```cmd
-deploy_now.bat
-```
-
 ---
 
 ## 📂 Project Structure
@@ -195,10 +189,6 @@ Contributions are what make the open-source community an amazing place to learn,
 
 ---
 
-## 📝 License
-
-Distributed under the MIT License. See `LICENSE` for more information.
-
 <div align="center">
-  Made with ❤️ for game nights and fun gatherings.
+  <sub>Built by <a href="https://github.com/SouL-Dev-exe">SouLa</a>.</sub>
 </div>
